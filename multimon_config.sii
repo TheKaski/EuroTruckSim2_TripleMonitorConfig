@@ -1,0 +1,79 @@
+SiiNunit
+{
+multimon_config : _nameless.2fca.b400 {
+ normalized_ui_x: 0.2288
+ normalized_ui_y: 0.0
+ normalized_ui_width: 0.5424
+ monitors: 3
+ monitors[0]: _nameless.2fda.3090
+ monitors[1]: _nameless.2fda.1c00
+ monitors[2]: _nameless.2fda.1400
+}
+
+monitor_config : _nameless.2fda.3090 {
+ name: center
+ normalized_x: 0.2288
+ normalized_y: 0.0
+ normalized_width: 0.5424
+ normalized_height: 1.00000
+ horizontal_fov_relative_offset: 0.000000
+ vertical_fov_relative_offset: 0.000000
+ heading_offset: 0.000000
+ pitch_offset: 0.000000
+ roll_offset: 0.000000
+ camera_space_offset: (0.000000, 0.000000, 0.000000)
+ horizontal_fov_override: 85.000000
+ vertical_fov_override: 65.000000
+ frustum_subrect_x: 0.000000
+ frustum_subrect_y: 0.000000
+ frustum_subrect_width: 1.000000
+ frustum_subrect_height: 1.000000
+ render_interior: true
+ render_exterior: true
+}
+
+monitor_config : _nameless.2fda.1c00 {
+ name: left
+ normalized_x: 0.000000
+ normalized_y: 0.0
+ normalized_width: 0.2288
+ normalized_height: 0.562500
+ horizontal_fov_relative_offset: 1.000000
+ vertical_fov_relative_offset: 0.000000
+ heading_offset: -30.000000
+ pitch_offset: 0.000000
+ roll_offset: 0.000000
+ camera_space_offset: (0.000000, 0.000000, 0.000000)
+ horizontal_fov_override: 85.000000
+ vertical_fov_override: 0.000000
+ frustum_subrect_x: 0.000000
+ frustum_subrect_y: 0.21875
+ frustum_subrect_width: 1.000000
+ frustum_subrect_height: 0.5625
+ render_interior: true
+ render_exterior: true
+}
+
+monitor_config : _nameless.2fda.1400 {
+ name: right
+ normalized_x: 0.7712
+ normalized_y: 0.0
+ normalized_width: 0.2288
+ normalized_height: 1.0
+ horizontal_fov_relative_offset: -1.000000
+ vertical_fov_relative_offset: 0.000000
+ heading_offset: 30.000000
+ pitch_offset: 0.000000
+ roll_offset: 0.000000
+ camera_space_offset: (0.000000, 0.000000, 0.000000)
+ horizontal_fov_override: 85.000000
+ vertical_fov_override: 0.000000
+ frustum_subrect_x: 0.000000
+ frustum_subrect_y: 0.21875
+ frustum_subrect_width: 1.000000
+ frustum_subrect_height: 0.5625
+ render_interior: true
+ render_exterior: true
+}
+
+}
