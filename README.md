@@ -1,0 +1,1 @@
+# EuroTruckSim2_TripleMonitorConfig
